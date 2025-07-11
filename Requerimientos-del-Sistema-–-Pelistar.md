@@ -15,7 +15,7 @@
 
 ---
 
-## 📋 Requerimientos No Funcionales (RNF)
+## Requerimientos No Funcionales (RNF)
 
 | Código | Descripción                                                                 |
 |--------|------------------------------------------------------------------------------|
