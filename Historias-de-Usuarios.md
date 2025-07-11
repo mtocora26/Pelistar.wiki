@@ -10,18 +10,13 @@ A continuación, se listan las principales historias de usuario definidas para e
 | [HU002](HU002) | Buscar contenido         | Como usuario, quiero buscar títulos por su nombre, para encontrarlos rápidamente dentro de mi colección. |
 | [HU003](HU003) | Filtrar catálogo         | Como usuario, quiero filtrar las películas o series por género o estado, para explorar contenido según mis preferencias. |
 
-
-## 🗂️ Tabla Resumen
-
-| ID     | Requerimiento                        | Historia de Usuario | Estado     | Prioridad |
-|--------|--------------------------------------|----------------------|------------|-----------|
-| HU001  | Registro de películas y series       | Agregar títulos      | ✅ Completado | Alta      |
-| HU002  | Búsqueda de títulos                  | Buscar por nombre    | ⏳ En desarrollo | Alta  |
-| HU003  | Filtro por categoría                 | Filtrar por género y estado | ❌ Pendiente | Media  |
-| HU004  | Marcar favoritos                     | Gestionar favoritos  | ❌ Pendiente | Media     |
-| HU005  | Editar y eliminar títulos            | Modificar/eliminar entradas | ❌ Pendiente | Alta  |
-
 ---
+### ✅ Revisión del conjunto de historias
 
-
+| Criterio      | Comentario                                                                 | Realizado por     |
+|---------------|----------------------------------------------------------------------------|-------------------|
+| Forma         | Las historias siguen el formato recomendado: identificación, nombre corto, descripción clara, y criterios de aceptación. | @Manolo           |
+| Completo      | Se cubren las funcionalidades básicas del sistema: agregar, buscar y consultar estadísticas. No hay omisiones importantes en esta fase. | @Manolo           |
+| Consistente   | Todas las historias están escritas con el mismo nivel de detalle y redacción, lo que facilita su lectura y desarrollo. | @Manolo           |
+| Independiente | Cada historia puede ser implementada y probada por separado sin depender de otra. | @Manolo           |
 
